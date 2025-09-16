@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+    <head runat="server">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>SS Buildtech</title>
+        <meta name="description" content="">
+        <meta name="keywords" content="">
+        <link rel="shortcut icon" href="image-old/fav-icon.png">
+        <link rel="stylesheet" href="css/bootstrap.min-old.css">
+        <link rel="stylesheet" href="css/aos-old.css">
+        <link rel="stylesheet" href="css/style-old.css">
+        <link rel="stylesheet" href="css/animate.min-old.css">
+
+    </head>
+
+    <body>
+     
+        <div class="ss-section mb-5">
+            <div class="col-lg-10 mx-auto">
+                <img src="image-old/logo.jpg" class="logo animated fadeInUp" style="animation-delay: .5s">
+            <div class="svg-tst">
+                <svg viewbox="0 0 100 12" class="animated fadeInUp" style="animation-delay: 1.5s">
+                    <defs>
+                      <linearGradient id="gradient" x1="0" x2="0" y1="0" y2="1">
+                        <stop offset="5%" stop-color="#2d85ce"/>
+                        <stop offset="95%" stop-color="#2d85ce"/>
+                      </linearGradient>
+                      <pattern id="wave" x="0" y="0" width="120" height="20" patternUnits="userSpaceOnUse">
+                        <path id="wavePath" d="M-40 9 Q-30 7 -20 9 T0 9 T20 9 T40 9 T60 9 T80 9 T100 9 T120 9 V20 H-40z" mask="url(#mask)" fill="url(#gradient)"> 
+                          <animateTransform
+                              attributeName="transform"
+                              begin="0s"
+                              dur="3.5s"
+                              type="translate"
+                              from="0,0"
+                              to="40,0"
+                              repeatCount="indefinite" />
+                        </path>
+                      </pattern>
+                    </defs>
+                    <text text-anchor="middle" x="50" y="10" font-size="7" fill="url(#wave)"  fill-opacity="1">UNDER CONSTRUCTION</text>
+                    <text text-anchor="middle" x="50" y="10" font-size="7" fill="url(#gradient)" fill-opacity="0.7">UNDER CONSTRUCTION</text>
+                  </svg>
+            </div>
+
+              <div class="vert-line"></div>
+
+              <div class="ongoing-pro col-xl-8 col-lg-9 mx-auto animated fadeInUp" style="animation-delay: 2s">
+                  <!-- <h4 data-aos="fade-up" data-aos-duration="3000" data-aos-once="true">Ongoing Projects</h4> -->
+                    <div class="row mx-0 col-lg-12">
+                        <div class="col-sm-6 pro-list">
+                            <img src="image-old/Ayaana-Logo.png">
+                            <p>7 UBER Luxury Sea View Apts<br>
+                                @THIRUVANMIYUR</p>
+                        </div>
+                        <div class="col-sm-6 pro-list">
+                            <img src="image-old/Amaira-Logo.png">
+                            <p>16 UBER Luxury Sea View Apts<br>
+                                @THIRUVANMIYUR</p>
+                        </div>
+                    </div>
+              </div>
+            </div>
+              
+        </div>
+        <footer class="animated fadeInUp" style="animation-delay: 2.5s">
+            <p>© <script type="text/javascript">
+                var today = new Date()
+                var year = today.getFullYear()
+                document.write(year)
+            </script> SS Buildtech</p>
+        </footer>
+        <script src="js/jquery.min-old.js"></script>
+        <script src="js/popper.min-old.js"></script>
+        <script src="js/bootstrap.min-old.js"></script>
+        <script src="js/aos-old.js"></script>
+        <script src="js/jquery-old.js"></script>
+        <script>  AOS.init(); </script>
+        <script>
+            jQuery(function ($) {
+
+            // Function which adds the 'animated' class to any '.animatable' in view
+            var doAnimations = function () {
+
+            // Calc current offset and get all animatables
+            var offset = $(window).scrollTop() + $(window).height(),
+                $animatables = $('.animatable');
+
+            // Unbind scroll handler if we have no animatables
+            if ($animatables.length == 0) {
+                $(window).off('scroll', doAnimations);
+            }
+
+            // Check all animatables and animate them if necessary
+            $animatables.each(function (i) {
+                var $animatable = $(this);
+                if (($animatable.offset().top + $animatable.height() - 20) < offset) {
+                    $animatable.removeClass('animatable').addClass('animated');
+                }
+            });
+
+            };
+
+            // Hook doAnimations on scroll, and trigger a scroll
+            $(window).on('scroll', doAnimations);
+            $(window).trigger('scroll');
+
+            });
+        </script>
+    </body>
+
+</html>
